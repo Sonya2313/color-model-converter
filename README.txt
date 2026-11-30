@@ -1,3 +1,1 @@
-npm install
-npm run dev
-(сборка для публикации: npm run build, папка dist)
+https://app.netlify.com/projects/eloquent-sherbet-b532a2/overview?modal=go-live

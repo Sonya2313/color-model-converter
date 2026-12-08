@@ -1,4 +1,2 @@
 # Лаба 5
-
-npm install
-npm run dev
+https://pkg5.netlify.app
